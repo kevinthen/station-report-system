@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.env
+*.db
+backend/static/assets/
+backend/static/index.html
+.DS_Store
